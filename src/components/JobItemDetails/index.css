@@ -1,0 +1,95 @@
+.detailsMainCont {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.detailsLowerCont {
+  min-height: 100vh;
+  background-color: #000000;
+  background-size: cover;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.linkCont {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.skillsList {
+  padding-left: 0px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.skillListItem {
+  width: 32%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.skillName {
+  font-family: Roboto;
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 20px;
+  margin-left: 7px;
+}
+
+.lifeAtCompanyHead {
+  font-family: Roboto;
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.lifeAtCompanyDescCont {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.lifeAtCompanyDesc {
+  font-family: Roboto;
+  color: #f8fafc;
+  line-height: 1.9;
+  font-size: 15px;
+  font-weight: 300;
+  width: 70%;
+}
+
+.lifeAtCompanyImg {
+  width: 28%;
+}
+
+.similarJobsList {
+  list-style: none;
+  padding-left: 0px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.similarJobItem {
+  border-width: 0px;
+  border-radius: 10px;
+  background-color: #272727;
+  padding: 20px;
+  margin-bottom: 20px;
+  width: 32%;
+  margin-right: 10px;
+}
+
+.similarJobsLocCont {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 100%;
+}

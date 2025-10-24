@@ -1,0 +1,65 @@
+.loginMainCont {
+  min-height: 100vh;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loginForm {
+  width: 30%;
+  background-color: #272727;
+  border-radius: 10px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logoImg {
+  width: 30%;
+  margin-bottom: 12px;
+}
+
+.usernameInputCont {
+  width: 100%;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.usernameInput {
+  padding: 10px;
+  background-color: transparent;
+  border: 1px solid #64748b;
+  border-radius: 5px;
+  color: #7e858e;
+  font-size: 14px;
+  outline: none;
+  font-family: Roboto;
+}
+
+.loginBtn {
+  width: 100%;
+  background-color: #4f46e5;
+  border-width: 0px;
+  border-radius: 8px;
+  padding: 10px;
+  align-items: center;
+  color: #ffffff;
+  font-size: 12px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  outline: none;
+}
+
+.loginErrMsg {
+  font-family: Roboto;
+  margin: 0px;
+  padding: 0px;
+  color: #ff0b37;
+  font-size: 12px;
+  align-self: flex-start;
+  font-weight: 300;
+}

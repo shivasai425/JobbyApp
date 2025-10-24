@@ -1,0 +1,47 @@
+.homeMainCont {
+  min-height: 100vh;
+  background-color: #ffffff;
+  background-size: cover;
+}
+
+.homePageCont {
+  height: 90vh;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  padding: 30px;
+}
+
+.homeContentCont {
+  width: 30%;
+  padding-top: 40px;
+}
+
+.homePageMainHead {
+  font-size: 50px;
+  color: #ffffff;
+  font-family: Roboto;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.homePageDesc {
+  font-family: Roboto;
+  color: #f8fafc;
+  font-size: 16px;
+  margin-bottom: 30px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.jobsBtn {
+  background-color: #6366f1;
+  color: #ffffff;
+  border-width: 0px;
+  cursor: pointer;
+  padding: 10px;
+  padding-left: 17px;
+  padding-right: 17px;
+  border-radius: 4px;
+  font-family: Roboto;
+  font-size: 13px;
+}

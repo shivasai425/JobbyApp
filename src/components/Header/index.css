@@ -1,0 +1,51 @@
+.headerMainCont {
+  background-color: #272727;
+  height: 10vh;
+  padding: 12px;
+  padding-left: 35px;
+  padding-right: 35px;
+  display: flex;
+  align-items: center;
+}
+
+.headerMainContUl {
+  padding-left: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  width: 100%;
+}
+
+.headerLogo {
+  width: 100%;
+  height: 30px;
+  border-width: 0px;
+  outline: none;
+}
+
+.homeLink {
+  text-decoration: none;
+  font-family: Roboto;
+  color: #ffffff;
+  font-size: 13px;
+  margin-right: 10px;
+}
+
+.logoutBtn {
+  background-color: #6366f1;
+  color: #ffffff;
+  border-width: 0px;
+  cursor: pointer;
+  padding: 5px;
+  padding-left: 17px;
+  padding-right: 17px;
+  border-radius: 4px;
+  font-family: Roboto;
+  font-size: 13px;
+}
+
+.headerLinksCont {
+  display: flex;
+  align-items: center;
+}
